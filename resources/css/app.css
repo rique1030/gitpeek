@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+@custom-variant hover (&:hover);
+
+.token.operator {
+    background: none !important;
+
+    color: oklch(63.7% 0.237 25.331) !important;
+}
+.token.punctuation {
+    color: white !important;
+}
+
+.token.property {
+    color: oklch(63.7% 0.237 25.331) !important;
+}
+
+
+.token.string {
+    color: oklch(70.4% 0.14 182.503) !important;
+}
+
+
+.token.number,.token.boolean{
+    color: oklch(71.4% 0.203 305.504) !important;
+}
+
+table {
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid oklch(37.3% 0.034 259.733);
+    padding: 8px 16px;
+}
